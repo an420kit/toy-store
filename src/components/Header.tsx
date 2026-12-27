@@ -255,6 +255,10 @@ export const Header: React.FC<HeaderProps> = ({
                 </button>
               );
             })}
+            <a href="./tiny-trail.html" aria-label="Play Tiny Trail typing game" className="transition-all pb-0.5 cursor-pointer whitespace-nowrap flex items-center gap-1.5 border-b-2 border-transparent text-[#7d562d] hover:text-[#171411] hover:border-[#7d562d]/40">
+              <span className="material-symbols-outlined text-[15px]">sports_esports</span>
+              <span>Tiny Trail</span>
+            </a>
           </div>
         </div>
       </nav>
@@ -284,6 +288,10 @@ export const Header: React.FC<HeaderProps> = ({
                 <span className="material-symbols-outlined text-[16px] opacity-40">chevron_right</span>
               </button>
             ))}
+            <a href="./tiny-trail.html" onClick={() => setMobileMenuOpen(false)} className="text-left py-2.5 px-3 rounded-lg flex items-center justify-between text-[#7d562d] hover:bg-[#f5f3f0]">
+              <span className="flex items-center gap-2"><span className="material-symbols-outlined text-[16px]">sports_esports</span><span>Tiny Trail typing game</span></span>
+              <span className="material-symbols-outlined text-[16px] opacity-40">chevron_right</span>
+            </a>
 
             <div className="pt-2 mt-2 border-t border-[#e4e2df] flex flex-col gap-1">
               <button
